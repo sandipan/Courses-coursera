@@ -33,6 +33,12 @@ Create a new TaskNote component that displays a short read-only note attached to
 
 # Update CLAUDE.md to always extract magic numbers and configuration values into a dedicated utils file — never hardcode them inline inside a component.
 
+# Research the topic "How black holes are formed" and write a
+short article about it — 200 to 250 words, accurate content,
+suitable for a general audience. Add it to src/data/articles.js
+following exactly the same data structure as the existing articl
+Use "Editorial Team" as the author and today's date.
+
 # cmd
 > notepad .env
 # ANTHROPIC_API_KEY=your_api_key_here
@@ -50,3 +56,22 @@ Create a new TaskNote component that displays a short read-only note attached to
 # ollama launch claude --model qwen3.5:4b
 # set OLLAMA_CONTEXT_LENGTH=16384
 # set CLAUDE_CODE_MAX_CONTEXT_TOKENS=16384
+
+
+
+#set ANTHROPIC_BASE_URL=http://127.0.0.1:11434
+#set ANTHROPIC_AUTH_TOKEN=ollama
+#set ANTHROPIC_API_KEY=
+#set ANTHROPIC_MODEL=qwen3.5:2b
+
+
+# create skill
+
+#mkdir .claude\skills\project-summary
+#notepad .claude\skills\project-summary\SKILL.md
+#/project-summary
+
+
+
+# codex
+# setx OLLAMA_CONTEXT_LENGTH 16384

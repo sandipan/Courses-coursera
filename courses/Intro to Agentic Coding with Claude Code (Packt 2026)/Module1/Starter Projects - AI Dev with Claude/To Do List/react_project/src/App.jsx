@@ -11,6 +11,7 @@ const App = () => {
   ]);
   const [filter, setFilter] = useState('All');
 
+  // Derived state: visibleTasks is calculated from the tasks array and current filter value
   const visibleTasks = tasks.filter(task => {
     if (filter === 'Active') return !task.completed;
     if (filter === 'Completed') return task.completed;
