@@ -1,0 +1,52 @@
+# 1. Initialize and create the private repo
+git init
+git add .
+git commit --allow-empty -m "initial commit"
+#gh repo create my-project --private --source=. --remote=origin --push
+git remote add origin https://github.com/sandipan/my-project.git
+git push -u origin HEAD
+
+
+# 2. Generate CLAUDE.md
+claude -p "Create a CLAUDE.md file with sections for Project, Stack, Critical Rules, and Validation, each with placeholder text." --permission-mode acceptEdits
+
+# 3. Commit and push it
+git add CLAUDE.md
+git commit -m "add skeleton CLAUDE.md"
+git push
+
+git add . && git commit -m "Save my progress before Claude"
+
+## ToDoList
+
+# Add a filter bar to the Todo app with three options: All, Active, and Completed. Clicking a filter should show only the relevant tasks. The active filter should be visually highlighted. Do not add any # new dependencies — use only what's already in the project.
+
+# Add a task completion sound effect. When the user marks a task as complete, play a short pleasant beep sound.
+
+## AppReader
+
+@src/components/TaskItem.jsx @src/components/TaskItem.module.css
+
+Create a new TaskNote component that displays a short read-only note attached to a task. Follow exactly the same structure and CSS module pattern as TaskItem — same file naming, same class naming conventions, same way of receiving props.
+  ⎿  Read src/components/TaskItem.jsx (30 lines)
+  ⎿  Read src/components/TaskItem.module.css (54 lines)
+
+# Update CLAUDE.md to always extract magic numbers and configuration values into a dedicated utils file — never hardcode them inline inside a component.
+
+# cmd
+> notepad .env
+# ANTHROPIC_API_KEY=your_api_key_here
+> claude
+# Create a modular Python programming tutor using the
+# Anthropic API. Include main.py, proper exception handling,
+# a README.md, and runnable examples.
+/exit
+> python main.py
+
+
+# ollama --version
+# ollama list
+# ollama ps
+# ollama launch claude --model qwen3.5:4b
+# set OLLAMA_CONTEXT_LENGTH=16384
+# set CLAUDE_CODE_MAX_CONTEXT_TOKENS=16384
