@@ -1,0 +1,20 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "ollama/gemma4:e4b",
+  "provider": {
+    "ollama": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Ollama",
+      "options": {
+        "baseURL": "http://127.0.0.1:11434/v1"
+      },
+      "models": {
+        "gemma4:e4b": {
+          "name": "gemma4:e4b",
+          "reasoning": true,
+          "tools": true
+        }
+      }
+    }
+  }
+}

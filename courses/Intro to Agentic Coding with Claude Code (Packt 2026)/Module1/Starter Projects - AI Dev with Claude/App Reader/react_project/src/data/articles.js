@@ -29,6 +29,19 @@ The practical implications are clear. Students who sleep after studying recall s
     author: "Editorial Team",
     date: "2025-12-02",
   },
+  {
+    id: 3,
+    title: "How Black Holes Are Formed",
+    summary:
+      "From the collapse of massive stars to the mysteries of supermassive giants, a plain-language look at how black holes come to be.",
+    content: `Most black holes are born from the violent deaths of massive stars. A star shines because nuclear fusion in its core pushes outward, balancing the inward pull of gravity. When a star more than about 20 times the mass of the Sun runs out of fuel, that outward pressure fails. In a fraction of a second, the core collapses under its own weight, triggering a powerful supernova explosion that blasts the star's outer layers into space.
+
+What remains is the crushed core. If this remnant is heavy enough—roughly more than three times the Sun's mass—no known force can stop the collapse. The matter is squeezed into an incredibly small, dense point called a singularity, surrounded by a boundary known as the event horizon. Once anything crosses the event horizon, not even light can escape, which is why black holes appear black.
+
+Not all black holes form this way. Some may have formed in the early universe from collapsing clouds of gas, and supermassive black holes, millions to billions of times the Sun's mass, sit at the centers of most galaxies. Astronomers are still studying how these giants grew so large. By observing X-rays, gravitational waves, and the motion of nearby stars, scientists continue to piece together the life stories of these mysterious objects.`,
+    author: "Editorial Team",
+    date: "2026-12-10",
+  },
 ];
 
 export default articles;

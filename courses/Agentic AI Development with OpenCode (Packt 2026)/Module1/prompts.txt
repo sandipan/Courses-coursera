@@ -1,0 +1,29 @@
+Briefly explain the architecture of this project. What are the main entry points in this codebase? How does authentication work across this project? Which folders contain the API routes, data access and UI logic?
+
+Good roadmap, but let's first ask me some questions regarding to this roadmap! Maybe come up with question and answer, so I can select and we can order them here.
+
+Create a `PLAN.md` file based on the latest updated project plan.
+
+The file should:
+- Clearly structure the project into phases
+- Include goals and tasks for each phase
+- Allow easy tracking of progress (e.g., checkboxes or status indicators)
+- Be organized in a way that makes it simple to update phase statuses over time
+
+Ensure the document is clean, consistent, and serves as a single source of truth for project planning and execution.
+
+Let's review the first steps and plan out Phase 1. Read the PLAN.md file and focus on the Bug Fixes & Security phase (tasks 1.1 through 1.4).
+
+Before we start implementing anything, I want to make sure we're aligned. Go through each task, look at the actual codebase, and ask me any questions you need answered first.
+
+Things like: what the current code looks like, whether there are edge cases I care about, how I want something handled, anything that's unclear or has more than one reasonable approach.
+
+Once we've talked through it and have a solid plan for each task, we'll move into implementation one task at a time. Don't write any code until I say we're good to go.
+
+/django-backend-engineer Now let's implement it. Work through tasks one at a time, in order. For each task: implement the change, explain what you did and why, then wait for my confirmation before moving to the next one. Do not batch them all together.
+
+Read Plan.md, focus on task 2.1 Look at the Post model in blog/models.py, the search view and template and also any base templates the project uses. Tell me what currently exists and what needs to change. Ask me about anything that is unclear!
+
+Good plan. Now use it and start implementing the changes, and update the PLAN.md file.
+
+Now create a README.md file explaining the project briefly. Also include setup process and development environment configuration
