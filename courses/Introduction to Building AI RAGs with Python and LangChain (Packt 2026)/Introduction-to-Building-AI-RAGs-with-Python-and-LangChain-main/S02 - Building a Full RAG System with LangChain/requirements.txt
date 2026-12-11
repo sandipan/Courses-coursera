@@ -1,0 +1,7 @@
+langchain==1.0.3
+langchain-google-genai==3.0.1
+python-dotenv==1.2.1
+pypdf==6.1.3
+langchain-huggingface==1.0.1
+sentence-transformers==5.1.2
+langchain-community==0.4.1
