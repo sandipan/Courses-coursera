@@ -1,0 +1,13 @@
+#mkdir D:\AI-Coding-Agent
+#cd D:\AI-Coding-Agent
+
+py -3.13 -m venv .venv
+.venv\Scripts\activate
+
+pip install litellm python-dotenv
+
+ollama run qwen3.5:4b
+
+
+
+echo .env > .gitignore
